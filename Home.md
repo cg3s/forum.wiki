@@ -10,6 +10,8 @@
 
 [如何安全的科学上网？](https://github.com/cg3s/qa/wiki/如何安全的科学上网？)
 
+[如何正确的更新节点列表？](https://github.com/cg3s/qa/wiki/如何正确的更新节点列表？)
+
 [当前网络环境，SS及SSR该怎么配置协议混淆才是最佳？](https://github.com/cg3s/qa/wiki/当前网络环境，SS及SSR该怎么配置协议混淆才是最佳？)
 
 [开发者们的代理设置](https://github.com/cg3s/qa/wiki/开发者们的代理设置)
