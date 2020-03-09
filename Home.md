@@ -2,7 +2,7 @@
 
 [常见问题列表](https://github.com/cg3s/qa/wiki/常见问题列表)
 
-[已解决问题列表](https://github.com/cg3s/qa/issues?q=is%3Aissue+is%3Aclosed)[存档](https://github.com/cg3s/forums/issues?q=is%3Aissue+is%3Aclosed)
+[已解决问题列表](https://github.com/cg3s/qa/issues?q=is%3Aissue+is%3Aclosed)|[存档](https://github.com/cg3s/forums/issues?q=is%3Aissue+is%3Aclosed)
 
 [为何弃用QQ作为客服支持？](https://github.com/cg3s/qa/wiki/为何弃用QQ作为客服支持？)
 
