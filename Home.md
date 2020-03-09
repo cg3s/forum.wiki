@@ -4,6 +4,8 @@
 
 [已解决问题列表](https://github.com/cg3s/qa/issues?q=is%3Aissue+is%3Aclosed)
 
+[存档-已解决问题列表](https://github.com/cg3s/forums/issues?q=is%3Aissue+is%3Aclosed)
+
 [为何弃用QQ作为客服支持？](https://github.com/cg3s/qa/wiki/为何弃用QQ作为客服支持？)
 
 [关于为何停用在线客服系统的说明？](https://github.com/cg3s/qa/wiki/关于为何停用在线客服系统的说明)
