@@ -22,4 +22,6 @@
 
 [如何更高级的使用本站服务？](https://github.com/cg3s/qa/wiki/如何更高级的使用本站服务？)
 
+[chatGPT使用指南](https://github.com/cg3s/forum/wiki/chatGPT%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
+
 备用-[客户端下载](https://github.com/cg3s/qa/wiki/客户端下载)
