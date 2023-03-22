@@ -7,7 +7,7 @@
 freyleinatim@outlook.com----QGY3xXFSfCN----sk-uPEo9uXbh3ryds1rPCZwLizT3BlbkFJz6furB12bhAEUkArfijO
 
 |注意：|仅为举例，非有效账户|
-|----|----|
+|:----|:----|
 |邮箱|freyleinatim@outlook.com|
 |邮箱密码|QGY3xXFSfCN|
 |key|sk-uPEo9uXbh3ryds1rPCZwLizT3BlbkFJz6furB12bhAEUkArfijO|
