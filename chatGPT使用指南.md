@@ -40,7 +40,7 @@ cktgyxxxxd@outlook.com----nxcu9qxxxfMR
 
 # 4 - chatGPT改密，避免被盗
 
-访问：https://platform.openai.com/login/，填写购买的账户，点击Continue，点击Forgot password？点击 Continue 登录邮箱 https://outlook.live.com/owa/，输入账户密码，收到邮件后即可改密。
+访问：[https://platform.openai.com/login/](https://platform.openai.com/login/)，填写购买的账户，点击Continue，点击Forgot password?，点击 Continue 登录邮箱 [https://outlook.live.com/owa/](https://outlook.live.com/owa/)，输入账户密码，收到邮件后即可改密。
 
 # Q&A - 常见问题解答
 
