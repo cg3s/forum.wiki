@@ -4,13 +4,12 @@
 # 1 - 领取账户信息
 检查卡密信息，如以下格式：
 
-freyleinatim@outlook.com----QGY3xXFSfCN----sk-uPEo9uXbh3ryds1rPCZwLizT3BlbkFJz6furB12bhAEUkArfijO
+cktgyxxxxd@outlook.com----nxcu9qxxxfMR
 
 |注意：|仅为举例，非有效账户|
 |:----|:----|
-|邮箱|freyleinatim@outlook.com|
-|邮箱密码|QGY3xXFSfCN|
-|key|sk-uPEo9uXbh3ryds1rPCZwLizT3BlbkFJz6furB12bhAEUkArfijO|
+|邮箱|cktgyxxxxd@outlook.com|
+|邮箱密码|nxcu9qxxxfMR|
 
 # 2 - 邮箱登录及改密
 登录地址：https://login.microsoftonline.com/
@@ -53,4 +52,19 @@ A: 网络问题，请自行排查
 
 A：官网提交工单或加企鹅 3181677150（注明：chatGPT账户问题）
 
+**Q: API如何使用**
+
+根据官网描述目前测试阶段，使用 ChatGPT 完全免费
+
+购买的账号含5美金 余额有效期3个月左右 
+
+目前不建议调用api使用，能上官网就上官网对话！！！
+
+官网政策更改赠送金额由18刀变5刀但是回答价格改了 原来的价格0.12回复1K 现在0.002回复1K 18刀回答45万 现在五刀回答125万汉字
+
+api使用计费说明 按回答内容计费
+
+$0.0200/1000 tokens
+
+1个token是一个英文单词，一个汉字2个token
 
