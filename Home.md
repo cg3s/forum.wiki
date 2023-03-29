@@ -4,4 +4,4 @@
 
 [chatGPT使用指南](https://github.com/cg3s/forum/wiki/chatGPT-Guide)
 
-[小火箭Shadowrocket美国区账户使用说明](https://github.com/cg3s/forum/wiki/Shadowrocket-GuideE)
+[小火箭Shadowrocket美国区账户使用说明](https://github.com/cg3s/forum/wiki/Shadowrocket-Guide)
