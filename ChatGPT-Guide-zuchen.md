@@ -1,0 +1,2 @@
+
+【ChatGPT账号----ChatGPT密码----API(不建议用)----邮箱密码】【ChatGPT登录地址：https://chat.openai.com/登录步骤：点Login后，直接输入账号密码登录即可。修改密码步骤：Login点完后，输入账号，点继续，然后点Forgot password忘记密码重置。邮箱登录地址：https://mail.zuchen.cn 务必第一时间修改密码哦！】目前非常不建议调用api使用（容易封号），能上官网就上官网对话！！！
